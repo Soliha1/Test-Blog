@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+{%for article in articles %}
+    <h2>{{article.title}}</h2>
+    <p>{{article.author}}</p>
+    <p>{{article.created_at}}</p>
+    <p>{{article.context}}</p>
+    <a href="{% url 'edit' article.slug%}">Tahrirlash</a>
+     <a href="{% url 'delete' article.slug%}">O'chirish</a>
+
+    {%if tags%}
+        <p>{{article.tags}}</p>
+    {%endif%}
+
+{%endfor%}
+</body>
+</html>

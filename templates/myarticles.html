@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+{%if articles%}
+    {%for article in articles%}
+        <a href="{% url 'detail-page' article.slug %}">{{article.title}}</a>
+    {%endfor%}
+{%else%}
+<p>Siz hech nima qoshmagansiz</p>
+{%endif%}
+
+<hr>
+<h1>Yangi qoshish</h1>
+ <form id="task-form" method="post">
+     {% csrf_token%}
+<input type="text" name="title" placeholder="Sarlavha...">
+<input type="text" name="context" placeholder="Matn...">
+<input type="date" name="created_at" placeholder="Sana...">
+<input type="text" name="author" placeholder="Muallif...">
+<button type="submit" class="login">Saqlash</button>
+
+     </form>
+</body>
+</html>

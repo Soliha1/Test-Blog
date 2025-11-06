@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<form id="task-form" method="post">
+     {% csrf_token%}
+<input type="text" id="task-name" name="title" value="{{article.title}}">
+<input type="text" id="author" name="author" value="{{article.author}}">
+<input type="text" id="created_at" name="created_at" value="{{article.created_at}}">
+<input type="text" id="context" name="context" value="{{article.context}}">
+<button  class="btn">Save</button>
+        <a href="{%url 'myarticles'%}" class="btn cancel">Cancel</a>
+
+</form>
+</body>
+
+</html>

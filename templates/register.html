@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Royhatdan otish</title>
+</head>
+<body>
+<h1>Royhatdan otish</h1>
+            <form method="post" >
+			{% csrf_token %}
+			<label for="username">Foydalanuvchi nomi:</label>
+			<input type="text" name="username" id="username" placeholder="foydalanuvchi nomi...">
+			<label for="password">Parol:</label>
+			<input type="text" name="password" id="password" placeholder="parolingizni kiriting...">
+			<label for="confirm_password">Parolni tasdiqlash:</label>
+			<input type="text" name="confirm_password" id="confirm_password" placeholder="parolni tasdiqlang...">
+				<button type="submit" class="login">Yuborish</button>
+			<a href="{%url 'login'%}" >login</a>
+            </form>
+</body>
+</html>

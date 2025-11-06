@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<h1>Tizimga kirish</h1>
+            <form method="post" >
+			{% csrf_token %}
+			<label for="username">Foydalanuvchi nomi:</label>
+			<input type="text" name="username" id="username" placeholder="foydalanuvchi nomi...">
+            <label for="password">Parol:</label>
+			<input type="text" name="password" id="password" placeholder="parolingizni kiriting...">
+                <button type="submit" class="login">Yuborish</button>
+            </form>
+</body>
+</html>
